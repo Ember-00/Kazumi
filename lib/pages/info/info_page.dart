@@ -45,7 +45,6 @@ class _InfoPageState extends State<InfoPage>
     with SingleTickerProviderStateMixin {
   static const List<String> _infoTabs = <String>[
     '概览',
-    '吐槽',
     '角色',
     '关联',
     '制作人员',
@@ -222,20 +221,18 @@ class _InfoPageState extends State<InfoPage>
 
   void onInfoTabChanged() {
     final index = infoTabController.index;
-    if (index == 1) {
-      onCommentsTabSelected();
-    }
-    if (index == 2 &&
+    
+    if (index == 1 &&
         infoController.characterList.isEmpty &&
         !charactersIsLoading &&
         !charactersIsEmpty &&
         !charactersQueryTimeout) {
       loadCharacters();
     }
-    if (index == 3 && infoController.canLoadRelations) {
+    if (index == 2 && infoController.canLoadRelations) {
       loadRelations();
     }
-    if (index == 4 &&
+    if (index == 3 &&
         infoController.staffList.isEmpty &&
         !staffIsLoading &&
         !staffIsEmpty &&
