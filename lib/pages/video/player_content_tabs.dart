@@ -37,7 +37,7 @@ class PlayerContentTabs extends StatelessWidget {
                 Expanded(
                   child: ConnectedTabs(
                     controller: controller,
-                    labels: const ['选集', '评论'],
+                    labels: const ['选集', ],
                     onSelected: (index) {
                       if (index == 0) onEpisodesSelected();
                     },
