@@ -496,16 +496,6 @@ class _InfoTabViewState extends State<InfoTabView> {
             );
           },
         ),
-        InfoCommentsView(
-          interest: widget.bangumiItem.interest,
-          comments: widget.commentsList,
-          isLoading: widget.commentsIsLoading,
-          hasLoaded: widget.commentsHasLoaded,
-          hasError: widget.commentsQueryTimeout,
-          onReviewTap: widget.onWriteReview,
-          onRetry: () => widget.loadMoreComments(loadMore: false),
-          onLoadMore: () => widget.loadMoreComments(loadMore: true),
-        ),
         charactersListBody,
         relationsListBody,
         staffListBody,
