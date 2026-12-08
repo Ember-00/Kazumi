@@ -86,7 +86,7 @@ class _VideoPageState extends State<VideoPage>
     videoPageController.applyPlaybackArgs(widget.args);
     windowManager.addListener(this);
 
-    tabController = TabController(length: 2, vsync: this);
+    tabController = TabController(length: 1, vsync: this);
 
     playResume = GStorage.getSetting(SettingsKeys.playResume);
     disableAnimations =
