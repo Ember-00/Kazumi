@@ -556,11 +556,6 @@ class _VideoPageState extends State<VideoPage>
               controller: tabController,
               children: [
                 episodePanel,
-                EpisodeCommentsSheet(
-                  episode: episodeNum,
-                  selection: videoPageController.selectedEpisode,
-                  videoPageController: videoPageController,
-                ),
               ],
             ),
           ),
